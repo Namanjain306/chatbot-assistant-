@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+myvenv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
+.vscode/
+.idea/
+*.log
+TODO.md
